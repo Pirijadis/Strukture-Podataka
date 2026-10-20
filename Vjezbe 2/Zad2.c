@@ -3,7 +3,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-#define MAX_CHAR 10
+#define MAX_CHAR 15
 
 typedef struct osoba* pozicija;
 typedef struct osoba {
