@@ -45,7 +45,6 @@ int push(Position head, double value)
 	newNode->value = value;
 	newNode->next = head->next;
 	head->next = newNode;
-
 	return SUCCESS;
 }
 
