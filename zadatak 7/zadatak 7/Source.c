@@ -127,4 +127,4 @@ void ispisiDirektorij(Pozicija trenutni) {
         printf("- %s\n", temp->naziv);
         temp = temp->sljedeci;
     }
-}
+} 
